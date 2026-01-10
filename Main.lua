@@ -1,5 +1,5 @@
 -- LINK
-local link = "https://roblox.com.py/games/2753915549/Blox-Fruits?privateServerLinkCode=17223200346934582287881599767086"
+local link = "https://www.roblox.com/share?code=5bf3953cef101c4e8e2c80947a29571d&type=Server"
 
 -- SERVICES
 local UIS = game:GetService("UserInputService")
